@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javed Warsi  Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="jw-logo.png">
+</head>
+<body>
+    <!-- Navigation  | AI Developer-->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">JW</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Neural Network Canvas Background -->
+    <canvas id="neuralNetwork"></canvas>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-title-wrapper">
+                <h1 class="hero-title gradient-text">JAVED WARSI</h1>
+            </div>
+            <div class="typewriter-container">
+                <h2 class="hero-subtitle" id="typewriter"></h2>
+            </div>
+            <p class="hero-tagline">Building Intelligent Solutions with Code</p>
+            <a href="#projects" class="cta-button">
+                <span>View My Work</span>
+                <div class="cta-glow"></div>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title gradient-text" data-aos="fade-up">About Me</h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p class="about-intro">
+                        <!-- passionate AI Developer and  "after a start"  -->
+                        I'm a Full Stack Engineer with expertise in test automation and quality assurance. 
+                        I have Successfully completed my Bachelor of Technology in Computer Science at GITM Lucknow, I specialize in building 
+                        intelligent solutions that bridge the gap between artificial intelligence and practical applications.
+                    </p>
+                    <p class="about-intro">
+                        With hands-on experience in automation testing, full stack development, and network management, I bring a 
+                        comprehensive approach to software development. My journey includes training at QSpiders in testing methodologies, 
+                        developing CRM systems with Django, and guiding 200+ learners through Android development.
+                    </p>
+                    <div class="education-card glass-card">
+                        <h3>Education</h3>
+                        <div class="education-content">
+                            <h4>Bachelor of Technology – Computer Science and Engineering</h4>
+                            <p class="institution">Goel Institute of Technology and Management, Lucknow</p>
+                            <p class="duration">2022 - 2025</p>
+                            <p class="cgpa">CGPA: <span class="highlight">7.96/10</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats-grid" data-aos="fade-left">
+                    <div class="stat-card glass-card">
+                        <div class="stat-number" data-target="..">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-number" data-target="5">0</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-number" data-target="25">0</div>
+                        <div class="stat-label">Total Projects</div>
+                        <!-- <div class="stat-label">Students Impacted</div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title gradient-text" data-aos="fade-up">Skills &amp; Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Core Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">OOP</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="category-title">Frameworks &amp; Tools</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Django</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Selenium</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JIRA</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Postman</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">GIT &amp; Github</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="category-title">Testing &amp; Development</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Manual Testing</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Automation Testing</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">API Testing</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Full Stack Dev</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Android Dev</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+                    <h3 class="category-title">Soft Skills</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Team Management</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Event Management</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Public Speaking</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title gradient-text" data-aos="fade-up">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <h3>Trainee</h3>
+                            <span class="timeline-duration">Feb 2025 - Aug 2025</span>
+                        </div>
+                        <h4 class="company">QSpiders, Noida</h4>
+                        <ul class="timeline-description">
+                            <li>Simultaneously trained in Manual Testing, Automation Testing, and API testing including tools like Selenium and JIRA</li>
+                            <li>Learning industry best practices for Test case design, Bug reporting, and Agile testing methodologies</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Selenium</span>
+                            <span class="tech-tag">JIRA</span>
+                            <span class="tech-tag">API Testing</span>
+                            <span class="tech-tag">Agile</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <h3>Summer Internship</h3>
+                            <span class="timeline-duration">Jul 2024 - Aug 2024</span>
+                        </div>
+                        <h4 class="company">Netcamp, Ghaziabad</h4>
+                        <ul class="timeline-description">
+                            <li>Successfully completed summer training in Network Management using Linux, Android Development with Core Java</li>
+                            <li>Building Android Apps with Firebase: Guided learners through real-time app development, enhancing skills for 200 participants</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Linux</span>
+                            <span class="tech-tag">Android</span>
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <h3>Full Stack Development</h3>
+                            <span class="timeline-duration">Feb 2024 - May 2024</span>
+                        </div>
+                        <h4 class="company">Softpro India, Lucknow</h4>
+                        <ul class="timeline-description">
+                            <li>Worked on CRM system as Full stack developer using Python, Django, HTML/CSS, JavaScript, and SQL</li>
+                            <li>Integrated role-based access control, User Authentication, and Real-time data updates</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">SQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title gradient-text" data-aos="fade-up">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-header">
+                        <h3>E-Commerce Testing</h3>
+                        <span class="project-date">Mar 2025</span>
+                    </div>
+                    <p class="project-description">
+                        Performed Manual Testing on comprehensive E-commerce web application covering User Authentication, 
+                        Product Search &amp; Filters, Shopping Cart &amp; Checkout, and Order Management
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Manual Testing</span>
+                        <span class="tech-tag">Test Cases</span>
+                        <span class="tech-tag">QA</span>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <!-- <span class="project-link-btn">View Details</span> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-header">
+                        <h3>CRM Automation Testing</h3>
+                        <span class="project-date">June 2025 - July 2025</span>
+                    </div>
+                    <p class="project-description">
+                        Automated functional and regression testing of Vtiger CRM using Java, Selenium WebDriver, TestNG, 
+                        and Maven with POM design pattern. Integrated data-driven testing through Apache POI
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">Selenium</span>
+                        <span class="tech-tag">TestNG</span>
+                        <span class="tech-tag">Maven</span>
+                        <span class="tech-tag">Apache POI</span>
+                        <span class="tech-tag">Git</span>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <!-- <span class="project-link-btn">View Details</span> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <!-- <h2 class="section-title gradient-text" data-aos="fade-up">Projects</h2> -->
+            <div class="projects-grid">
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-header">
+                        <h3>CRM App</h3>
+                        <span class="project-date">Feb 2024 - May 2024</span>
+                    </div>
+                    <p class="project-description">
+                        I developed a CRM application using Django for the backend and HTML/CSS/JavaScript for the frontend. 
+                        The application features user authentication, role-based access control, and real-time data updates.
+                        here I integrate with Django's ORM to manage customer data efficiently.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JS</span>
+                        <span class="tech-tag">Bootstrap</span>
+                        <span class="tech-tag">Tailwind</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Django</span>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <!-- <span class="project-link-btn">View Details</span> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-header">
+                        <h3>Gyan WelFare Foundation</h3>
+                        <span class="project-date">Oct 2025</span>
+                    </div>
+                    <p class="project-description">
+                        I Love to Share my First Experience as freelancer with Gyan WelFare Foundation where I developed
+                        their Official Website using HTML, CSS, and JavaScript. The website features responsive design,
+                        interactive elements, and showcases the foundation's mission and projects effectively.
+                        And the Website is Live Now: <a href="https://gyan-welfare-foundation.org/">https://gyan-welfare-foundation.org/</a>
+                        here I learn a new website development platform called "WIX"
+
+                    </p>
+                    <div class="tech-tags">
+                       <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JS</span>
+                        <span class="tech-tag">Bootstrap</span>
+                        <span class="tech-tag">Tailwind</span>
+                        <span class="tech-tag">WIX</span>
+                        <!-- <span class="tech-tag">Git</span> -->
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <!-- <span class="project-link-btn">View Details</span> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <!-- <h2 class="section-title gradient-text" data-aos="fade-up">Projects</h2> -->
+            <div class="projects-grid">
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-header">
+                        <h3>Portfolio</h3>
+                        <span class="project-date">Oct 2025</span>
+                    </div>
+                    <p class="project-description">
+                        Again I really excited to share my Second Project as freelancer with myself where I developed
+                        Portfolio Website using HTML, CSS, and JavaScript. The website features responsive design.
+                        
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JS</span>
+                        <span class="tech-tag">Bootstrap</span>
+                        <span class="tech-tag">Tailwind</span>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <!-- <span class="project-link-btn">View Details</span> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-header">
+                        <h3>Apna Photo</h3>
+                        <span class="project-date">June 2024 - July 2025</span>
+                    </div>
+                    <p class="project-description">
+                        This is my Final Year Project Which is basically on AI-driven Photo sharing platform. 
+                        where I worked with my team to developed the project using Python, and intelligence algorithms
+                        to enhance user experience. The platform allows users to upload, share, and discover photos,
+                        after recognizing the Face using QR. and then store the own images.  
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JS</span>
+                        <span class="tech-tag">Bootstrap</span>
+                        <span class="tech-tag">Python & python Libraries</span>
+                        <span class="tech-tag">CNN, KNN etc.</span>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <!-- <span class="project-link-btn">View Details</span> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <h2 class="section-title gradient-text" data-aos="fade-up">Certifications &amp; Achievements</h2>
+            <div class="certifications-grid">
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-icon">🏆</div>
+                    <h3>Android Development, Network Management &amp; Web Dev</h3>
+                    <p class="cert-provider">Netcamp Solutions Pvt. Ltd, RKGIT Ghaziabad</p>
+                    <p class="cert-date">Jul 2024 - Aug 2024</p>
+                </div>
+
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-icon">🏆</div>
+                    <h3>Full Stack Python with Django</h3>
+                    <p class="cert-provider">Softpro India Lucknow</p>
+                    <p class="cert-date">Feb 2024 - May 2024</p>
+                </div>
+            </div>
+
+            <div class="achievements-section" data-aos="fade-up" data-aos-delay="300">
+                <h3 class="subsection-title">Achievements &amp; Volunteer Work</h3>
+                <div class="achievements-grid">
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon">🥉</div>
+                        <h4>3rd Prize in College Project Exhibition</h4>
+                        <p>2022</p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon">👥</div>
+                        <h4>Community Lead - COMPUNERD Clubs</h4>
+                        <p>GITM, Lucknow | 2023 - 2024</p>
+                        <p class="achievement-desc">Conducted online and offline technical Coding Quiz impacting over 200 students</p>
+                    </div>
+
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon">🎯</div>
+                        <h4>Event Organizer - GITM</h4>
+                        <p>Lucknow, India | 2023 - 2024</p>
+                        <p class="achievement-desc">Organized events, conducted workshops reaching over 300 students</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title gradient-text" data-aos="fade-up">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Let's Connect</h3>
+                    <p class="contact-intro">
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:javedwarsi3099@gmail.com">javedwarsi3099@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <a href="tel:+919839673598">+91-9839673598</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <!-- <div class="contact-icon">💻</div> -->
+                            <a href="https://github.com/JavedWarsi" target="_blank" class="social-link" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" width="24" height="24">
+                                <path fill="currentColor" d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                            <div class="contact-text">
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/JavedWarsi" target="_blank">github.com/JavedWarsi</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- <div class="social-links">
+                        <a href="https://github.com/JavedWarsi" target="_blank" class="social-link" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" width="24" height="24">
+                                <path fill="currentColor" d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                    </div> -->
+                </div>
+                <form class="contact-form glass-card" data-aos="fade-left">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span>Send Message</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Javed Warsi. All rights reserved.</p>
+            <p class="footer-tagline">Crafted with passion and code ✨</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
